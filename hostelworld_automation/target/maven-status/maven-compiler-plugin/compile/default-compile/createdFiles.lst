@@ -1,0 +1,7 @@
+automation\pages\SearchPage.class
+automation\base\BaseTest.class
+automation\tests\HostelworldTest.class
+automation\App.class
+automation\AutofillCheckout.class
+automation\pages\HotelDetailsPage.class
+automation\tests\HotelDetailsTabScrollTest.class

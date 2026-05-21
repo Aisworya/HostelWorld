@@ -1,0 +1,598 @@
+<div visibility="hidden"><style>
+ 
+    .rps_4555 html, .rps_4555 *
+        {font-size:16px;
+        font-family:"Inter",sans-serif}
+    .rps_4555 html, .rps_4555 *
+        {font-size:16px;
+        font-family:"Inter",sans-serif}
+    .rps_4555 > div
+        {max-width:800px;
+        margin:auto}
+    .rps_4555 > div
+        {max-width:800px;
+        margin:auto}
+    .rps_4555 .x_booking-time
+        {font-size:14px;
+        color:#747e9c}
+    .rps_4555 .x_booking-time
+        {font-size:14px;
+        color:#747e9c}
+    .rps_4555 .x_details
+        {margin-top:16px}
+    .rps_4555 .x_details
+        {margin-top:16px}
+    .rps_4555 .x_bold-text
+        {font-weight:bold}
+    .rps_4555 .x_bold-text
+        {font-weight:bold}
+    .rps_4555 .x_font-20
+        {font-size:20px}
+    .rps_4555 .x_font-20
+        {font-size:20px}
+    .rps_4555 .x_margin-btm-20
+        {margin-bottom:20px}
+    .rps_4555 .x_margin-btm-20
+        {margin-bottom:20px}
+    .rps_4555 .x_border-bottom
+        {border-bottom:1px solid #ddd;
+        width:100%}
+    .rps_4555 .x_border-bottom
+        {border-bottom:1px solid #ddd;
+        width:100%}
+    .rps_4555 .x_border-left
+        {border-left:1px solid #ddd}
+    .rps_4555 .x_border-left
+        {border-left:1px solid #ddd}
+    .rps_4555 .x_hotel-details-section
+        {display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        height:200px}
+    .rps_4555 .x_hotel-details-section
+        {display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        height:200px}
+    .rps_4555 .x_hotel-image img
+        {max-width:200px;
+        max-height:200px}
+    .rps_4555 .x_hotel-image img
+        {max-width:200px;
+        max-height:200px}
+    .rps_4555 .x_hotel-details
+        {flex-grow:1;
+        flex-basis:0;
+        flex-shrink:0;
+        display:flex;
+        flex-direction:column;
+        justify-content:space-between;
+        margin-top:10px}
+    .rps_4555 .x_hotel-details
+        {flex-grow:1;
+        flex-basis:0;
+        flex-shrink:0;
+        display:flex;
+        flex-direction:column;
+        justify-content:space-between;
+        margin-top:10px}
+    .rps_4555 .x_hotel-details p
+        {margin:0;
+        margin-bottom:8px}
+    .rps_4555 .x_hotel-details p
+        {margin:0;
+        margin-bottom:8px}
+    .rps_4555 .x_hotel-details .x_hotel-name
+        {font-size:20px;
+        font-weight:bold;
+        color:#121417}
+    .rps_4555 .x_hotel-details .x_hotel-name
+        {font-size:20px;
+        font-weight:bold;
+        color:#121417}
+    .rps_4555 .x_hotel-details .x_sub-detail
+        {font-size:1rem;
+        color:#747e9c}
+    .rps_4555 .x_hotel-details .x_sub-detail
+        {font-size:1rem;
+        color:#747e9c}
+    .rps_4555 .x_action-btn-container
+        {display:flex;
+        flex-direction:row;
+        margin:32px 0 0;
+        padding-bottom:16px}
+    .rps_4555 .x_action-btn-container
+        {display:flex;
+        flex-direction:row;
+        margin:32px 0 0;
+        padding-bottom:16px}
+    .rps_4555 .x_manage-booking-btn
+        {color:#111;
+        text-decoration:none;
+        font-size:18px;
+        margin-right:16px}
+    .rps_4555 .x_manage-booking-btn
+        {color:#111;
+        text-decoration:none;
+        font-size:18px;
+        margin-right:16px}
+    .rps_4555 .x_print-invoice-btn
+        {color:#121417;
+        text-decoration:none;
+        font-size:18px;
+        margin-left:16px}
+    .rps_4555 .x_print-invoice-btn
+        {color:#121417;
+        text-decoration:none;
+        font-size:18px;
+        margin-left:16px}
+    .rps_4555 .x_detail
+        {margin:16px 0}
+    .rps_4555 .x_detail
+        {margin:16px 0}
+    .rps_4555 .x_detail p
+        {margin:0}
+    .rps_4555 .x_detail p
+        {margin:0}
+    .rps_4555 .x_label
+        {color:#747e9c;
+        font-size:1.2rem}
+    .rps_4555 .x_label
+        {color:#747e9c;
+        font-size:1.2rem}
+    .rps_4555 .x_bg
+        {color:#747e9c}
+    .rps_4555 .x_bg
+        {color:#747e9c}
+    .rps_4555 .x_small
+        {font-size:0.9rem}
+    .rps_4555 .x_small
+        {font-size:0.9rem}
+    .rps_4555 .x_value
+        {color:#333}
+    .rps_4555 .x_value
+        {color:#333}
+    .rps_4555 .x_flex-row
+        {display:flex;
+        flex-direction:row}
+    .rps_4555 .x_flex-row
+        {display:flex;
+        flex-direction:row}
+    .rps_4555 .x_room-details
+        {margin:20px 0}
+    .rps_4555 .x_room-details
+        {margin:20px 0}
+    .rps_4555 .x_room-details h3
+        {color:#333;
+        font-size:20px}
+    .rps_4555 .x_room-details h3
+        {color:#333;
+        font-size:20px}
+    .rps_4555 .x_room-details .x_details
+        {display:flex;
+        flex-direction:row;
+        justify-content:space-between}
+    .rps_4555 .x_room-details .x_details
+        {display:flex;
+        flex-direction:row;
+        justify-content:space-between}
+    .rps_4555 .x_room-details .x_details .x_title
+        {flex-grow:1;
+        flex-basis:0;
+        flex-shrink:0;
+        font-weight:bold}
+    .rps_4555 .x_room-details .x_details .x_title
+        {flex-grow:1;
+        flex-basis:0;
+        flex-shrink:0;
+        font-weight:bold}
+    .rps_4555 .x_room-details .x_details .x_detail
+        {flex-grow:2;
+        flex-basis:0;
+        flex-shrink:0;
+        margin-top:0}
+    .rps_4555 .x_room-details .x_details .x_detail
+        {flex-grow:2;
+        flex-basis:0;
+        flex-shrink:0;
+        margin-top:0}
+    .rps_4555 table, .rps_4555 td, .rps_4555 th
+        {border:none}
+    .rps_4555 table, .rps_4555 td, .rps_4555 th
+        {border:none}
+    .rps_4555 p
+        {padding:0;
+        margin:0}
+    .rps_4555 p
+        {padding:0;
+        margin:0}
+    .rps_4555 .x_pv-5
+        {padding:5px 0}
+    .rps_4555 .x_pv-5
+        {padding:5px 0}
+    .rps_4555 .x_pv-10
+        {padding:10px 0}
+    .rps_4555 .x_pv-10
+        {padding:10px 0}
+    .rps_4555 .x_textc
+        {text-transform:capitalize}
+    .rps_4555 .x_textc
+        {text-transform:capitalize}
+    .rps_4555 .x_font-sm
+        {font-size:0.8rem}
+    .rps_4555 .x_font-sm
+        {font-size:0.8rem}
+    .rps_4555 .x_font-xs
+        {font-size:0.8rem}
+    .rps_4555 .x_font-xs
+        {font-size:0.8rem}
+    .rps_4555 .x_font-bold
+        {font-size:1.2rem;
+        font-weight:600}
+    .rps_4555 .x_font-bold
+        {font-size:1.2rem;
+        font-weight:600}
+    .rps_4555 ul
+        {margin:0;
+        padding-left:20px}
+    .rps_4555 ul
+        {margin:0;
+        padding-left:20px}
+    .rps_4555 ul li
+        {padding-top:5px}
+    .rps_4555 ul li
+        {padding-top:5px}
+    .rps_4555 h1
+        {color:#428bca;
+        font-size:1.3rem;
+        margin:10px 0px;
+        color:#121417}
+    .rps_4555 .x_headerDiv
+        {background-color:#ffffff}
+    .rps_4555 .x_booking-confirmation
+        {display:flex;
+        flex-direction:column;
+        justify-content:flex-start;
+        min-width:48%}
+    .rps_4555 .x_booking-confimration-label
+        {color:#636c7d;
+        font-size:14px;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0.1px}
+    .rps_4555 .x_booking-confimration-value
+        {color:#121417;
+        font-size:14px;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0.1px}
+    .rps_4555 .x_hw-hotel-image
+        {display:flex;
+        flex-direction:column;
+        justify-content:flex-start;
+        width:49%}
+    .rps_4555 .x_hw-hero-image
+        {min-width:100%;
+        height:auto;
+        padding:5px;
+        border-radius:16px}
+    .rps_4555 .x_hw-hotel-details
+        {display:flex;
+        flex-direction:column;
+        justify-content:flex-start;
+        min-width:49%}
+    .rps_4555 .x_child-count, .rps_4555 .x_adult-count, .rps_4555 .x_hw-board-basis, .rps_4555 .x_hw-room-name
+        {color:#121417;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0px;
+        padding:5px 0px;
+        font-size:14px}
+    .rps_4555 .x_free-cancellation
+        {font-weight:700;
+        font-size:14px;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#1d7c45;
+        display:flex;
+        flex-direction:row;
+        padding:5px 0px}
+    .rps_4555 .x_non-refundable
+        {font-weight:500;
+        font-size:14px;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#121417;
+        padding:5px 0px}
+    .rps_4555 .x_hw-price-breakup
+        {display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center}
+    .rps_4555 .x_hw-price-label, .rps_4555 .x_hw-price-value
+        {font-size:16px;
+        color:#121417;
+        font-weight:500;
+        line-height:20px;
+        letter-spacing:0px;
+        max-width:49%;
+        padding:5px 0px}
+    .rps_4555 .x_hw-price-taxes-label, .rps_4555 .x_hw-price-taxes-value
+        {font-size:14px;
+        color:#636c7d;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0px;
+        max-width:49%;
+        padding:5px 0px}
+    .rps_4555 .x_hw-room-breakdown
+        {margin:5px 0px;
+        border-bottom:1px solid #DDDFE4}
+    .rps_4555 .x_hw-price-breakdown-row
+        {display:flex;
+        flex-direction:row;
+        padding:10px 15px;
+        border-bottom:1px solid #DDDFE4;
+        justify-content:space-between}
+    .rps_4555 .x_hw-price-breakdown-row-label, .rps_4555 .x_hw-price-breakdown-row-value
+        {color:#121417;
+        font-size:14px;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0.1px}
+    .rps_4555 .x_hw-price-breakdown-total-row
+        {display:flex;
+        flex-direction:row;
+        padding:10px 15px;
+        border-bottom:1px solid #DDDFE4;
+        justify-content:space-between}
+    .rps_4555 .x_hw-price-breakdown-total-row-label, .rps_4555 .x_hw-price-breakdown-total-row-value
+        {font-size:14px;
+        font-weight:700;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#121417}
+    .rps_4555 hr
+        {border:1px solid #DDDFE4}
+    .rps_4555 .x_footer-section
+        {padding:20px 25px}
+    .rps_4555 .x_social-media-icons
+        {display:flex;
+        flex-direction:row;
+        margin-bottom:20px}
+    .rps_4555 .x_social-icon
+        {width:40px;
+        height:40px;
+        border-radius:50%;
+        margin-right:10px}
+    .rps_4555 .x_app-section
+        {margin-bottom:20px}
+    .rps_4555 .x_app-section h2
+        {font-size:18px;
+        font-weight:700;
+        line-height:24px;
+        letter-spacing:-0.1px;
+        color:#121417;
+        margin-bottom:10px;
+        margin-top:0}
+    .rps_4555 .x_app-section ul
+        {list-style:disc;
+        padding-left:20px;
+        margin:0}
+    .rps_4555 .x_app-section li
+        {font-size:14px;
+        color:#121417;
+        line-height:20px;
+        padding-top:5px;
+        list-style-type:disc}
+    .rps_4555 .x_email-preferences
+        {font-size:14px;
+        color:#121417;
+        line-height:20px;
+        margin-bottom:15px;
+        max-width:17em}
+    .rps_4555 .x_view-web-version
+        {color:#121417;
+        margin-bottom:15px}
+    .rps_4555 .x_view-web-version a
+        {color:#121417;
+        text-decoration:none;
+        font-weight:400;
+        font-size:14px}
+    .rps_4555 .x_copyright
+        {font-size:14px;
+        color:#121417;
+        margin-top:15px}
+    .rps_4555 .x_guest-status, .rps_4555 .x_guest-room-name, .rps_4555 .x_guest-pax-type
+        {font-size:14px;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#121417}
+    .rps_4555 .x_hw-guest-titles
+        {margin:5px 0px}
+    .rps_4555 .x_guest-name-title
+        {font-size:14px;
+        font-weight:700;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#121417;
+        margin:0px}
+    .rps_4555 h1
+        {color:#428bca;
+        font-size:1.3rem;
+        margin:10px 0px;
+        color:#121417}
+    .rps_4555 .x_headerDiv
+        {background-color:#ffffff}
+    .rps_4555 .x_booking-confirmation
+        {display:flex;
+        flex-direction:column;
+        justify-content:flex-start;
+        min-width:48%}
+    .rps_4555 .x_booking-confimration-label
+        {color:#636c7d;
+        font-size:14px;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0.1px}
+    .rps_4555 .x_booking-confimration-value
+        {color:#121417;
+        font-size:14px;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0.1px}
+    .rps_4555 .x_hw-hotel-image
+        {display:flex;
+        flex-direction:column;
+        justify-content:flex-start;
+        width:49%}
+    .rps_4555 .x_hw-hero-image
+        {min-width:100%;
+        height:auto;
+        padding:5px;
+        border-radius:16px}
+    .rps_4555 .x_hw-hotel-details
+        {display:flex;
+        flex-direction:column;
+        justify-content:flex-start;
+        min-width:49%}
+    .rps_4555 .x_child-count, .rps_4555 .x_adult-count, .rps_4555 .x_hw-board-basis, .rps_4555 .x_hw-room-name
+        {color:#121417;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0px;
+        padding:5px 0px;
+        font-size:14px}
+    .rps_4555 .x_free-cancellation
+        {font-weight:700;
+        font-size:14px;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#1d7c45;
+        display:flex;
+        flex-direction:row;
+        padding:5px 0px}
+    .rps_4555 .x_non-refundable
+        {font-weight:500;
+        font-size:14px;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#121417;
+        padding:5px 0px}
+    .rps_4555 .x_hw-price-breakup
+        {display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center}
+    .rps_4555 .x_hw-price-label, .rps_4555 .x_hw-price-value
+        {font-size:16px;
+        color:#121417;
+        font-weight:500;
+        line-height:20px;
+        letter-spacing:0px;
+        max-width:49%;
+        padding:5px 0px}
+    .rps_4555 .x_hw-price-taxes-label, .rps_4555 .x_hw-price-taxes-value
+        {font-size:14px;
+        color:#636c7d;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0px;
+        max-width:49%;
+        padding:5px 0px}
+    .rps_4555 .x_hw-room-breakdown
+        {margin:5px 0px;
+        border-bottom:1px solid #DDDFE4}
+    .rps_4555 .x_hw-price-breakdown-row
+        {display:flex;
+        flex-direction:row;
+        padding:10px 15px;
+        border-bottom:1px solid #DDDFE4;
+        justify-content:space-between}
+    .rps_4555 .x_hw-price-breakdown-row-label, .rps_4555 .x_hw-price-breakdown-row-value
+        {color:#121417;
+        font-size:14px;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0.1px}
+    .rps_4555 .x_hw-price-breakdown-total-row
+        {display:flex;
+        flex-direction:row;
+        padding:10px 15px;
+        border-bottom:1px solid #DDDFE4;
+        justify-content:space-between}
+    .rps_4555 .x_hw-price-breakdown-total-row-label, .rps_4555 .x_hw-price-breakdown-total-row-value
+        {font-size:14px;
+        font-weight:700;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#121417}
+    .rps_4555 hr
+        {border:1px solid #DDDFE4}
+    .rps_4555 .x_footer-section
+        {padding:20px 25px}
+    .rps_4555 .x_social-media-icons
+        {display:flex;
+        flex-direction:row;
+        margin-bottom:20px}
+    .rps_4555 .x_social-icon
+        {width:40px;
+        height:40px;
+        border-radius:50%;
+        margin-right:10px}
+    .rps_4555 .x_app-section
+        {margin-bottom:20px}
+    .rps_4555 .x_app-section h2
+        {font-size:18px;
+        font-weight:700;
+        line-height:24px;
+        letter-spacing:-0.1px;
+        color:#121417;
+        margin-bottom:10px;
+        margin-top:0}
+    .rps_4555 .x_app-section ul
+        {list-style:disc;
+        padding-left:20px;
+        margin:0}
+    .rps_4555 .x_app-section li
+        {font-size:14px;
+        color:#121417;
+        line-height:20px;
+        padding-top:5px;
+        list-style-type:disc}
+    .rps_4555 .x_email-preferences
+        {font-size:14px;
+        color:#121417;
+        line-height:20px;
+        margin-bottom:15px;
+        max-width:17em}
+    .rps_4555 .x_view-web-version
+        {color:#121417;
+        margin-bottom:15px}
+    .rps_4555 .x_view-web-version a
+        {color:#121417;
+        text-decoration:none;
+        font-weight:400;
+        font-size:14px}
+    .rps_4555 .x_copyright
+        {font-size:14px;
+        color:#121417;
+        margin-top:15px}
+    .rps_4555 .x_guest-status, .rps_4555 .x_guest-room-name, .rps_4555 .x_guest-pax-type
+        {font-size:14px;
+        font-weight:400;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#121417}
+    .rps_4555 .x_hw-guest-titles
+        {margin:5px 0px}
+    .rps_4555 .x_guest-name-title
+        {font-size:14px;
+        font-weight:700;
+        line-height:20px;
+        letter-spacing:0.1px;
+        color:#121417;
+        margin:0px}
+     
+    </style><div class="rps_4555"><div><div class="R1UVb" style="width: 100%;"><div class="qF8_5"><button type="button" class="fui-Button r1f29ykk wD8TJ ___1cf351u f1c21dwh f1p3nwhy f11589ue f1q5o8ev f1pdflbu fkfq4zb fjxutwb f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fkoldzo fhvnf4x fb6swo4 f1klyf7k f232fm2 f1l983o9 f1nhwcv0 f1gm6xmp fxoo9op f1v3eptx f1i0gk12 fd4bjan f18ktai2 fwbmr0d f44c6la" title="Show original size" aria-label="Show original size"><span class="fui-Button__icon rywnvv2"><i class="fui-Icon-font ___qaf4230 f14t3ns0 fne0op0 fmd4ok8 f303qgw f1sxfq9t" fill="currentColor" aria-hidden="true"></i></span></button></div><table width="100%" border="0" cellspacing="0" cellpadding="0" style="max-width:800px; margin:0 auto"><tbody><tr><td><table width="100%" border="0" cellspacing="0" cellpadding="0" style="background:#F1F2F4; text-align:center"><tbody><tr><td style="padding:5px 0; color:#121417; font-size:14px; font-weight:400">Bitte antworten Sie nicht auf diese E-Mail. </td></tr></tbody></table><table width="100%" border="0" cellspacing="0" cellpadding="0" style="padding:15px 25px"><tbody><tr><td align="left"><img data-imagetype="External" src="https://s3.ap-south-1.amazonaws.com/zentrumhub.email.assets/hostelworld/png-email-asset/hw-full.png" alt="Hostelworld" style="max-width:250px; display:block"> </td></tr></tbody></table><table width="100%" border="0" cellspacing="0" cellpadding="0" style="padding:10px 25px"><tbody><tr><td><img data-imagetype="External" src="https://s3.ap-south-1.amazonaws.com/zentrumhub.email.assets/hostelworld/png-email-asset/calendar-cancel.png" alt="Cancellation Icon" style="width:48px; height:48px; display:block; margin-bottom:10px"> </td></tr><tr><td style="padding-top:15px; color:#121417; font-size:24px; font-weight:700; line-height:32px; letter-spacing:-0.2px">Stornierung der Buchung </td></tr><tr><td style="color:#121417; font-size:16px; font-weight:400; line-height:24px; padding-top:10px">Deine Reservierung mit der Buchungsreferenz 6272564813 wurde storniert. </td></tr></tbody></table><table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top:20px; padding:0px 25px"><tbody><tr><td style="background:#eafaf1; padding:15px 30px; border-radius:16px; color:#121417; font-size:16px; line-height:24px">Der Erstattungsbetrag wird je nach Stornierungsbedingungen der Unterkunft innerhalb von 2–3 Werktagen bearbeitet. </td></tr></tbody></table><br><div style="padding:0px 25px"><table width="100%" border="0" cellspacing="0" cellpadding="0" style="border:1px solid #DDDFE4; border-radius:16px"><tbody><tr><td style="padding:10px 15px; font-size:18px; font-weight:700; border-bottom:1px solid #DDDFE4; color:#121417">Buchungsdetails </td></tr><tr><td style="padding:15px; border-bottom:1px solid #DDDFE4"><table width="100%"><tbody><tr><td style="font-size:14px; color:#636c7d">Vollständiger Name</td></tr><tr><td style="font-size:14px; color:#121417">Aisworya Mohanty</td></tr></tbody></table></td></tr><tr><td style="padding:15px; border-bottom:1px solid #DDDFE4"><table width="100%"><tbody><tr><td style="color:#636c7d; font-size:14px">E-Mail</td></tr><tr><td style="color:#121417; font-size:14px">aishworya@zentrumhub.com</td></tr></tbody></table></td></tr><tr><td style="padding:15px; border-bottom:1px solid #DDDFE4"><table width="100%"><tbody><tr><td style="color:#636c7d; font-size:14px">Telefonnummer</td></tr><tr><td style="color:#121417; font-size:14px">+9123456789</td></tr></tbody></table></td></tr><tr><td style="padding:15px; border-bottom:1px solid #DDDFE4"><table width="100%"><tbody><tr><td style="color:#636c7d; font-size:14px">Unterkunftsname</td></tr><tr><td style="color:#121417; font-size:14px">Chanmuan Resident</td></tr></tbody></table></td></tr><tr><td style="padding:15px; border-bottom:1px solid #DDDFE4"><table width="100%"><tbody><tr><td style="color:#636c7d; font-size:14px">Anreise</td></tr><tr><td style="color:#121417; font-size:14px">01 Jan., Fr 1:30 PM</td></tr></tbody></table></td></tr><tr><td style="padding:15px; border-bottom:1px solid #DDDFE4"><table width="100%"><tbody><tr><td style="color:#636c7d; font-size:14px">Abreise</td></tr><tr><td style="color:#121417; font-size:14px">02 Jan., Sa 11:30 AM</td></tr></tbody></table></td></tr><tr><td style="padding:15px; border-bottom:1px solid #DDDFE4"><table width="100%"><tbody><tr><td style="font-size:14px; color:#636c7d">Zimmer</td></tr><tr><td style="font-size:14px; color:#121417">Budget Zweibettzimmer </td></tr></tbody></table></td></tr><tr><td style="padding:15px; border-bottom:1px solid #DDDFE4"><table width="100%"><tbody><tr><td style="color:#636c7d; font-size:14px">Anzahl der Zimmer</td></tr><tr><td style="color:#121417; font-size:14px">1</td></tr></tbody></table></td></tr><tr><td style="padding:15px; border-bottom:1px solid #DDDFE4"><table width="100%"><tbody><tr><td style="color:#636c7d; font-size:14px">Zimmertyp</td></tr><tr><td style="color:#121417; font-size:14px">Hotel</td></tr></tbody></table></td></tr></tbody></table></div><br><hr><br><table width="100%" border="0" cellspacing="0" cellpadding="0" style="padding:10px 25px"><tbody><tr><td style="text-align:center; font-size:20px; font-weight:700; line-height:26px">Wir sind für dich da 👋 </td></tr><tr><td align="center" style="padding-top:15px"><table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center"><tbody><tr><td style="border:2px solid #121417; border-radius:16px; padding:10px 30px"><a href="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLtq04Th9S2LdcxP05F9TTAQY6NWE1i-2BQgyCag6kdYY-2BJ-2BOrgvbpQFBp7fDcZRNkd9g-3D-3Dx7Re_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2FhXw2H3tCe7OdMBR-2FtVZDEb4P32Td8X9360WEdXxu9GaLU4FLzWydbUbSGpkM8OP4FyGPTra-2BLiX1bIaUd23U7xnaoDOxhDRO2sdTMW4wmkB0pgIBELy73RIC7KsHGhUrQZ-2FScb2vLtcK-2FBPBWCN5g4-3D" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable" style="text-decoration:none; color:#121417; font-weight:700; font-size:16px" data-linkindex="0" title="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLtq04Th9S2LdcxP05F9TTAQY6NWE1i-2BQgyCag6kdYY-2BJ-2BOrgvbpQFBp7fDcZRNkd9g-3D-3Dx7Re_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2FhXw2H3tCe7OdMBR-2FtVZDEb4P32Td8X9360WEdXxu9GaLU4FLzWydbUbSGpkM8OP4FyGPTra-2BLiX1bIaUd23U7xnaoDOxhDRO2sdTMW4wmkB0pgIBELy73RIC7KsHGhUrQZ-2FScb2vLtcK-2FBPBWCN5g4-3D">Hilfezentrum </a></td></tr></tbody></table></td></tr></tbody></table><br><hr><br><table width="100%" border="0" cellspacing="0" cellpadding="0" style="padding:25px"><tbody><tr><td><table border="0" cellspacing="0" cellpadding="0" align="left" style="margin-bottom:20px"><tbody><tr><td style="padding-right:10px"><a href="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLkra4YEIKLnCyd4nxTcnnD0FkWCnWn0mzbZCsu-2FFWYqJkekg_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2Fvtnr4nwJDY409wl-2BiTit0aLg5DDSoK-2FDTEHR-2B9nbohvUogVDb2py7niEGwUpvKbJIbvzAbsn4-2FMh-2F1aolJVT-2BrgoUTcOhttqQP34KW8yWYYpewiGGq-2Fo9A5HuAYDQH1YUut5wR8BFqfbjMKIjgsgyU-3D" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable" data-linkindex="1" title="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLkra4YEIKLnCyd4nxTcnnD0FkWCnWn0mzbZCsu-2FFWYqJkekg_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2Fvtnr4nwJDY409wl-2BiTit0aLg5DDSoK-2FDTEHR-2B9nbohvUogVDb2py7niEGwUpvKbJIbvzAbsn4-2FMh-2F1aolJVT-2BrgoUTcOhttqQP34KW8yWYYpewiGGq-2Fo9A5HuAYDQH1YUut5wR8BFqfbjMKIjgsgyU-3D"><img data-imagetype="External" src="https://s3.ap-south-1.amazonaws.com/zentrumhub.email.assets/hostelworld/insta-vector.png" alt="Instagram" width="40" height="40" style="border-radius:50%; display:block"> </a></td><td style="padding-right:10px"><a href="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLinLzEIu2-2BTK5GVCvdiWovLZelkuzGunvWc9gUSxYlURffJr_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2FqRwqqdMg-2Fze4u3bgA5DgVZ5RhHLWBPo1iy-2Fu2c8BGhSN5ZgqCYbJn4vRoDRpfR8u7dhOmhDl7tOG-2By9CpDWGl7qLUGm2NxcaU0xFy-2FVTGErlorHUuVeXFo2DnJcrLlVzVq78jydLmfKUJIS-2F3sT8kY-3D" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable" data-linkindex="2" title="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLinLzEIu2-2BTK5GVCvdiWovLZelkuzGunvWc9gUSxYlURffJr_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2FqRwqqdMg-2Fze4u3bgA5DgVZ5RhHLWBPo1iy-2Fu2c8BGhSN5ZgqCYbJn4vRoDRpfR8u7dhOmhDl7tOG-2By9CpDWGl7qLUGm2NxcaU0xFy-2FVTGErlorHUuVeXFo2DnJcrLlVzVq78jydLmfKUJIS-2F3sT8kY-3D"><img data-imagetype="External" src="https://s3.ap-south-1.amazonaws.com/zentrumhub.email.assets/hostelworld/tiktok.png" alt="TikTok" width="40" height="40" style="border-radius:50%; display:block"> </a></td><td style="padding-right:10px"><a href="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLkbhzsKpg-2FB14s8JyzOMi4CLJ879-2BVTFi5WCdrQypdPj3wQb_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2FuFKHi7543doyGD2ypvKOA-2FgQLVkoLWsA0EE92cmSjbYZhb2RPLmnvFiS875LE4g8FbFM6fqv98l7WdJe3E-2BgJSlgvYCZnTUD3hmqOVarStj6nGHx95ZTxOcsKAMDIGjaA3BSdv9LkWockuXT4sW598-3D" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable" data-linkindex="3" title="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLkbhzsKpg-2FB14s8JyzOMi4CLJ879-2BVTFi5WCdrQypdPj3wQb_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2FuFKHi7543doyGD2ypvKOA-2FgQLVkoLWsA0EE92cmSjbYZhb2RPLmnvFiS875LE4g8FbFM6fqv98l7WdJe3E-2BgJSlgvYCZnTUD3hmqOVarStj6nGHx95ZTxOcsKAMDIGjaA3BSdv9LkWockuXT4sW598-3D"><img data-imagetype="External" src="https://s3.ap-south-1.amazonaws.com/zentrumhub.email.assets/hostelworld/fb-vector.png" alt="X" width="40" height="40" style="border-radius:50%; display:block"> </a></td><td><a href="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLoye-2BNPf45GULv9-2BfVdPsyEOxCqFm0-2FOAKSfNzy13PDlIbnvk-2B7buuqStjUMlEj4YQ-3D-3Dy0cc_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2Fgu9W4ZmxD5kOHypoazUqMB0hJrjHKzvHkaTM4ZXYYf0BHwoUVEWE2KY7mPuJXxEm0pOrQBwzjxlvG9OlmSJXkiowaV3iWL6h4hrzPINnA-2BdVD-2FZPp5ZM-2BKhdnilg9ifTUUNZv2HI4i4u8xhJt4x-2F5c-3D" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable" data-linkindex="4" title="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLoye-2BNPf45GULv9-2BfVdPsyEOxCqFm0-2FOAKSfNzy13PDlIbnvk-2B7buuqStjUMlEj4YQ-3D-3Dy0cc_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2Fgu9W4ZmxD5kOHypoazUqMB0hJrjHKzvHkaTM4ZXYYf0BHwoUVEWE2KY7mPuJXxEm0pOrQBwzjxlvG9OlmSJXkiowaV3iWL6h4hrzPINnA-2BdVD-2FZPp5ZM-2BKhdnilg9ifTUUNZv2HI4i4u8xhJt4x-2F5c-3D"><img data-imagetype="External" src="https://s3.ap-south-1.amazonaws.com/zentrumhub.email.assets/hostelworld/yt.png" alt="YouTube" width="40" height="40" style="border-radius:50%; display:block"> </a></td></tr></tbody></table><table width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td style="height:1px; font-size:1px; line-height:1px">&nbsp;</td></tr></tbody></table><table border="0" cellspacing="0" cellpadding="0" width="100%" style="margin-bottom:20px"><tbody><tr><td style="font-size:18px; font-weight:700; line-height:24px; color:#31363F; padding-bottom:10px">Hol mehr aus unserer App heraus </td></tr><tr><td><ul style="margin:0; padding-left:20px"><li style="font-size:14px; color:#121417; line-height:20px">Sieh dir deine Reisedetails jederzeit und überall an</li><li style="font-size:14px; color:#121417; line-height:20px">Chatte mit Reisenden, mach Pläne und triff dich</li><li style="font-size:14px; color:#121417; line-height:20px">Spare mit exklusiven App-Rabatten</li></ul></td></tr><tr><td align="left" style="padding-top:10px"><table border="0" cellspacing="0" cellpadding="0"><tbody><tr><td style="padding-right:10px"><a href="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLhnty9X-2FGTDiZcNvyK-2FNmEQkeIdHvL8j2FhRPN0ULLowp78DXnAJ9UT4uu6R4g1V9A-3D-3DQtgJ_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2Fq-2Brnzj74RH3DpAjRYCiT9-2BDzZAxXM7HRkLv2N0gA9f8TOyOg-2Bn1AczJV-2Byz1PU7CiC-2BPo89TnXfpCqatjFNpsqw2d8mgiO-2BN078zb3106IzsQljhCgCUS73YqBE6qfZOJ-2BffkaXQZXtlV6r4iU12Ls-3D" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable" data-linkindex="5" title="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLhnty9X-2FGTDiZcNvyK-2FNmEQkeIdHvL8j2FhRPN0ULLowp78DXnAJ9UT4uu6R4g1V9A-3D-3DQtgJ_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2Fq-2Brnzj74RH3DpAjRYCiT9-2BDzZAxXM7HRkLv2N0gA9f8TOyOg-2Bn1AczJV-2Byz1PU7CiC-2BPo89TnXfpCqatjFNpsqw2d8mgiO-2BN078zb3106IzsQljhCgCUS73YqBE6qfZOJ-2BffkaXQZXtlV6r4iU12Ls-3D"><img data-imagetype="External" src="https://s3.ap-south-1.amazonaws.com/zentrumhub.email.assets/hostelworld/png-email-asset/app-download-btn.svg" style="display:block"> </a></td><td><a href="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLhnty9X-2FGTDiZcNvyK-2FNmEQkeIdHvL8j2FhRPN0ULLowp78DXnAJ9UT4uu6R4g1V9A-3D-3DwMMc_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2FsNSxXHyhYwAghbce5guBIaqMBrVNsRroaZc2wGqHVw0fnYKHxOfKLeE6oEnkMN7Zg2CE7oi19MC1h6tM6IBxPaofp5Euk1HhyYrRosPuIc-2FVifXickABn7ngcB9qOX6I2s9-2FrqZRgJwksgG1foWWPg-3D" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable" data-linkindex="6" title="https://u52387208.ct.sendgrid.net/ls/click?upn=u001.y0w64FC6uF7hAp4-2F6H4pLhnty9X-2FGTDiZcNvyK-2FNmEQkeIdHvL8j2FhRPN0ULLowp78DXnAJ9UT4uu6R4g1V9A-3D-3DwMMc_RGikhhOQ5L9aloB1ae5cxtuNYy2YEje24Cj0eQZXRCn1YTZwY1a1btlDRks6fj0yhokelENVrPR4EiAhCta3-2FsNSxXHyhYwAghbce5guBIaqMBrVNsRroaZc2wGqHVw0fnYKHxOfKLeE6oEnkMN7Zg2CE7oi19MC1h6tM6IBxPaofp5Euk1HhyYrRosPuIc-2FVifXickABn7ngcB9qOX6I2s9-2FrqZRgJwksgG1foWWPg-3D"><img data-imagetype="External" src="https://s3.ap-south-1.amazonaws.com/zentrumhub.email.assets/hostelworld/png-email-asset/google-play.svg" style="display:block"> </a></td></tr></tbody></table></td></tr></tbody></table><table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom:15px"><tbody><tr><td style="font-size:14px; color:#121417; line-height:20px; max-width:17em">Aktualisiere deine E-Mail-Einstellungen, um die Art der E-Mails auszuwählen, die du erhältst, oder melde dich von allen zukünftigen E-Mails ab. </td></tr></tbody></table><table width="100%" border="0" cellspacing="0" cellpadding="0"><tbody><tr><td style="font-size:14px; color:#121417; line-height:20px">©1999 - 2026 Hostel​world​.com Limited </td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></div><img data-imagetype="External" src="https://u52387208.ct.sendgrid.net/wf/open?upn=u001.TUbJv-2FH-2BMY-2FtldKh06xXZrrFlglQngfgNQYxjl9K3dal-2FA2UrrcC6eq5MjhHfZ7VVkWIyPWAtxJdopwSuvLgX0BoOJQKfqCiM1VAZeS4FLs3sgP55aM2D6ggFXOZA5hoTSY7derfLqmUqgMiF2HZlHQ93GkLtH-2F0ZCmoYwO5seRm4ioaliJEoqdpat4P6WFnz8hNyt3aGHvoR7X6WwOUgGOMu-2BMPCkMSl8ixO04EO60-3D" alt="" width="1" height="1" border="0" style="height:1px!important; width:1px!important; border-width:0!important; margin-top:0!important; margin-bottom:0!important; margin-right:0!important; margin-left:0!important; padding-top:0!important; padding-bottom:0!important; padding-right:0!important; padding-left:0!important"> </div></div></div>

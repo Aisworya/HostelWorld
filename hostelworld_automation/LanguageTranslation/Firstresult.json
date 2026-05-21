@@ -1,0 +1,3511 @@
+{
+    "token": "17dad3a1-14ae-46ed-afd3-e6ffaee3e61a",
+    "nextResultsKey": "MF80OQ==",
+    "status": "InProgress",
+    "expectedHotelCount": "490",
+    "completedHotelCount": "50",
+    "currency": "USD",
+    "hotels": [
+        {
+            "id": "15277831",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 247.74,
+                "publishedRate": 0,
+                "baseRate": 206.62,
+                "commission": 0,
+                "taxes": 41.12,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "1673134",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "Refundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": true,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 0,
+                                "valueType": "Amount",
+                                "estimatedValue": 0,
+                                "start": "2026-04-22T00:00:00+00:00",
+                                "end": "2026-07-22T15:59:59+00:00"
+                            },
+                            {
+                                "value": 247.74,
+                                "valueType": "Amount",
+                                "estimatedValue": 247.74,
+                                "start": "2026-07-22T16:00:59+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": true,
+                "refundable": true,
+                "payAtHotel": true,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "71353500",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 177.19,
+                "publishedRate": 0,
+                "baseRate": 147.78,
+                "commission": 0,
+                "taxes": 29.41,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "14013264",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 177.19,
+                                "valueType": "Amount",
+                                "estimatedValue": 177.19,
+                                "start": "2026-04-22T09:54:26.7290764+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "72319190",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 110.38,
+                "publishedRate": 153.78,
+                "baseRate": 92.06,
+                "commission": 0,
+                "taxes": 18.32,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "10279922",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "seasonal_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "seasonal_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "30"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 126.35,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 110.38,
+                                "valueType": "Amount",
+                                "estimatedValue": 110.38,
+                                "start": "2026-04-22T09:54:26.7290867+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39681504",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 345.90,
+                "publishedRate": 0,
+                "baseRate": 288.49,
+                "commission": 0,
+                "taxes": 57.41,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "49705",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 345.90,
+                                "valueType": "Amount",
+                                "estimatedValue": 345.90,
+                                "start": "2026-04-22T09:54:26.7290924+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39615535",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 351.83,
+                "publishedRate": 384.43,
+                "baseRate": 293.44,
+                "commission": 0,
+                "taxes": 58.39,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "9027866",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "limited_time_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "limited_time_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "9"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 296.99,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 351.83,
+                                "valueType": "Amount",
+                                "estimatedValue": 351.83,
+                                "start": "2026-04-22T09:54:26.7290989+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39667584",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 276.24,
+                "publishedRate": 324.98,
+                "baseRate": 230.39,
+                "commission": 0,
+                "taxes": 45.85,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "5998811",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "seasonal_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "seasonal_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "16"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 256.32,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 276.24,
+                                "valueType": "Amount",
+                                "estimatedValue": 276.24,
+                                "start": "2026-04-22T09:54:26.7291081+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39654545",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 310.33,
+                "publishedRate": 0,
+                "baseRate": 258.82,
+                "commission": 0,
+                "taxes": 51.50,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "242885",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 310.33,
+                                "valueType": "Amount",
+                                "estimatedValue": 310.33,
+                                "start": "2026-04-22T09:54:26.7291138+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39608312",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 355.41,
+                "publishedRate": 0,
+                "baseRate": 296.42,
+                "commission": 0,
+                "taxes": 58.99,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "45802",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 355.41,
+                                "valueType": "Amount",
+                                "estimatedValue": 355.41,
+                                "start": "2026-04-22T09:54:26.7291196+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "40025529",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 273.16,
+                "publishedRate": 0,
+                "baseRate": 248.33,
+                "commission": 0,
+                "taxes": 24.83,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "7317344",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 273.16,
+                                "valueType": "Amount",
+                                "estimatedValue": 273.16,
+                                "start": "2026-04-22T09:54:26.7291257+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "70471406",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 240.21,
+                "publishedRate": 0,
+                "baseRate": 200.34,
+                "commission": 0,
+                "taxes": 39.86,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "12082764",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 240.21,
+                                "valueType": "Amount",
+                                "estimatedValue": 240.21,
+                                "start": "2026-04-22T09:54:26.7291329+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39761482",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 251.02,
+                "publishedRate": 0,
+                "baseRate": 209.36,
+                "commission": 0,
+                "taxes": 41.67,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "4697620",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": true,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 251.02,
+                                "valueType": "Amount",
+                                "estimatedValue": 251.02,
+                                "start": "2026-04-22T09:54:26.7291385+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": true,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "70443149",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 248.21,
+                "publishedRate": 0,
+                "baseRate": 207.02,
+                "commission": 0,
+                "taxes": 41.19,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "10860809",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 248.21,
+                                "valueType": "Amount",
+                                "estimatedValue": 248.21,
+                                "start": "2026-04-22T09:54:26.7291439+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39632051",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 282.88,
+                "publishedRate": 360.40,
+                "baseRate": 235.93,
+                "commission": 0,
+                "taxes": 46.95,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "2271321",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "limited_time_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "limited_time_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "23"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 290.09,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 282.88,
+                                "valueType": "Amount",
+                                "estimatedValue": 282.88,
+                                "start": "2026-04-22T09:54:26.7291508+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39658392",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 347.59,
+                "publishedRate": 0,
+                "baseRate": 289.90,
+                "commission": 0,
+                "taxes": 57.69,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "25081",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 347.59,
+                                "valueType": "Amount",
+                                "estimatedValue": 347.59,
+                                "start": "2026-04-22T09:54:26.7291578+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39671501",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 336.29,
+                "publishedRate": 0,
+                "baseRate": 280.47,
+                "commission": 0,
+                "taxes": 55.82,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "13104715",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 336.29,
+                                "valueType": "Amount",
+                                "estimatedValue": 336.29,
+                                "start": "2026-04-22T09:54:26.7291633+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "15251654",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 331.11,
+                "publishedRate": 0,
+                "baseRate": 276.15,
+                "commission": 0,
+                "taxes": 54.96,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "2976396",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 331.11,
+                                "valueType": "Amount",
+                                "estimatedValue": 331.11,
+                                "start": "2026-04-22T09:54:26.7291689+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39616206",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 280.24,
+                "publishedRate": 0,
+                "baseRate": 233.73,
+                "commission": 0,
+                "taxes": 46.51,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "613872",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 280.24,
+                                "valueType": "Amount",
+                                "estimatedValue": 280.24,
+                                "start": "2026-04-22T09:54:26.729185+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39658483",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 309.12,
+                "publishedRate": 0,
+                "baseRate": 257.81,
+                "commission": 0,
+                "taxes": 51.31,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "25047",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 309.12,
+                                "valueType": "Amount",
+                                "estimatedValue": 309.12,
+                                "start": "2026-04-22T09:54:26.7291919+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39636779",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 324.98,
+                "publishedRate": 0,
+                "baseRate": 271.05,
+                "commission": 0,
+                "taxes": 53.93,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "2311236",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 324.98,
+                                "valueType": "Amount",
+                                "estimatedValue": 324.98,
+                                "start": "2026-04-22T09:54:26.7291974+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39622671",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 298.61,
+                "publishedRate": 0,
+                "baseRate": 249.05,
+                "commission": 0,
+                "taxes": 49.56,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "2644935",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 298.61,
+                                "valueType": "Amount",
+                                "estimatedValue": 298.61,
+                                "start": "2026-04-22T09:54:26.7292028+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39684174",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 305.20,
+                "publishedRate": 0,
+                "baseRate": 254.55,
+                "commission": 0,
+                "taxes": 50.65,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "752235",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 305.20,
+                                "valueType": "Amount",
+                                "estimatedValue": 305.20,
+                                "start": "2026-04-22T09:54:26.7292081+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39786034",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 273.17,
+                "publishedRate": 0,
+                "baseRate": 227.84,
+                "commission": 0,
+                "taxes": 45.34,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "1134953",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "Refundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": true,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 0,
+                                "valueType": "Amount",
+                                "estimatedValue": 0,
+                                "start": "2026-04-22T00:00:00+00:00",
+                                "end": "2026-08-20T15:59:59+00:00"
+                            },
+                            {
+                                "value": 273.17,
+                                "valueType": "Amount",
+                                "estimatedValue": 273.17,
+                                "start": "2026-08-20T16:00:59+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": true,
+                "refundable": true,
+                "payAtHotel": true,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "72311233",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 183.12,
+                "publishedRate": 0,
+                "baseRate": 152.73,
+                "commission": 0,
+                "taxes": 30.39,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "15066948",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 183.12,
+                                "valueType": "Amount",
+                                "estimatedValue": 183.12,
+                                "start": "2026-04-22T09:54:26.7292217+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39628074",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 292.25,
+                "publishedRate": 343.82,
+                "baseRate": 243.74,
+                "commission": 0,
+                "taxes": 48.50,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "1710589",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "seasonal_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "seasonal_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "16"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 271.19,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 292.25,
+                                "valueType": "Amount",
+                                "estimatedValue": 292.25,
+                                "start": "2026-04-22T09:54:26.7292287+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39617037",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 357.95,
+                "publishedRate": 0,
+                "baseRate": 298.54,
+                "commission": 0,
+                "taxes": 59.41,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "268453",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "Refundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": true,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 0,
+                                "valueType": "Amount",
+                                "estimatedValue": 0,
+                                "start": "2026-04-22T00:00:00+00:00",
+                                "end": "2026-08-21T15:59:59+00:00"
+                            },
+                            {
+                                "value": 357.95,
+                                "valueType": "Amount",
+                                "estimatedValue": 357.95,
+                                "start": "2026-08-21T16:00:59+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": true,
+                "refundable": true,
+                "payAtHotel": true,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39636902",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 188.16,
+                "publishedRate": 221.37,
+                "baseRate": 156.93,
+                "commission": 0,
+                "taxes": 31.23,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "25167",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "seasonal_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "seasonal_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "16"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 174.60,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 188.16,
+                                "valueType": "Amount",
+                                "estimatedValue": 188.16,
+                                "start": "2026-04-22T09:54:26.7292441+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "41527351",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 187.03,
+                "publishedRate": 0,
+                "baseRate": 155.99,
+                "commission": 0,
+                "taxes": 31.04,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "9142970",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 187.03,
+                                "valueType": "Amount",
+                                "estimatedValue": 187.03,
+                                "start": "2026-04-22T09:54:26.7292497+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "41501345",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 303.51,
+                "publishedRate": 334.44,
+                "baseRate": 253.13,
+                "commission": 0,
+                "taxes": 50.37,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "270539",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "limited_time_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "limited_time_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "10"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 259.01,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 303.51,
+                                "valueType": "Amount",
+                                "estimatedValue": 303.51,
+                                "start": "2026-04-22T09:54:26.7292561+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39771588",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 252.22,
+                "publishedRate": 277.93,
+                "baseRate": 210.35,
+                "commission": 0,
+                "taxes": 41.87,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "25009",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "mobile_rate",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "mobile_rate",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "10"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 215.23,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 252.22,
+                                "valueType": "Amount",
+                                "estimatedValue": 252.22,
+                                "start": "2026-04-22T09:54:26.7292626+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "41638867",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 307.09,
+                "publishedRate": 0,
+                "baseRate": 256.12,
+                "commission": 0,
+                "taxes": 50.97,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "10325750",
+                "boardBasis": {
+                    "description": "breakfast_included",
+                    "type": "BedAndBreakfast"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 307.09,
+                                "valueType": "Amount",
+                                "estimatedValue": 307.09,
+                                "start": "2026-04-22T09:54:26.7292696+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": true,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": false,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39610069",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 251.95,
+                "publishedRate": 0,
+                "baseRate": 210.13,
+                "commission": 0,
+                "taxes": 41.82,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "25110",
+                "boardBasis": {
+                    "description": "breakfast_included",
+                    "type": "BedAndBreakfast"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 251.95,
+                                "valueType": "Amount",
+                                "estimatedValue": 251.95,
+                                "start": "2026-04-22T09:54:26.7292755+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": true,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": false,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "41610106",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 280.71,
+                "publishedRate": 0,
+                "baseRate": 234.12,
+                "commission": 0,
+                "taxes": 46.59,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "9717330",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 280.71,
+                                "valueType": "Amount",
+                                "estimatedValue": 280.71,
+                                "start": "2026-04-22T09:54:26.7292826+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "41368077",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 244.91,
+                "publishedRate": 0,
+                "baseRate": 204.27,
+                "commission": 0,
+                "taxes": 40.65,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "8128412",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "Refundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": true,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 0,
+                                "valueType": "Amount",
+                                "estimatedValue": 0,
+                                "start": "2026-04-22T00:00:00+00:00",
+                                "end": "2026-08-20T15:59:59+00:00"
+                            },
+                            {
+                                "value": 244.91,
+                                "valueType": "Amount",
+                                "estimatedValue": 244.91,
+                                "start": "2026-08-20T16:00:59+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": true,
+                "refundable": true,
+                "payAtHotel": true,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39673403",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 201.34,
+                "publishedRate": 0,
+                "baseRate": 167.92,
+                "commission": 0,
+                "taxes": 33.42,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "262704",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "Refundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 0,
+                                "valueType": "Amount",
+                                "estimatedValue": 0,
+                                "start": "2026-04-22T00:00:00+00:00",
+                                "end": "2026-08-17T15:59:59+00:00"
+                            },
+                            {
+                                "value": 201.34,
+                                "valueType": "Amount",
+                                "estimatedValue": 201.34,
+                                "start": "2026-08-17T16:00:59+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": true,
+                "refundable": true,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "53708124",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 239.50,
+                "publishedRate": 643.84,
+                "baseRate": 217.72,
+                "commission": 0,
+                "taxes": 21.77,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "9731108",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "seasonal_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "seasonal_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "65"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": true,
+                "additionalCharges": [],
+                "publishedBaseRate": 600.30,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 239.50,
+                                "valueType": "Amount",
+                                "estimatedValue": 239.50,
+                                "start": "2026-04-22T09:54:26.7293046+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": true,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "41517956",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 169.36,
+                "publishedRate": 0,
+                "baseRate": 141.25,
+                "commission": 0,
+                "taxes": 28.11,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "8695744",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 169.36,
+                                "valueType": "Amount",
+                                "estimatedValue": 169.36,
+                                "start": "2026-04-22T09:54:26.7293101+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39658391",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 309.33,
+                "publishedRate": 0,
+                "baseRate": 257.99,
+                "commission": 0,
+                "taxes": 51.34,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "25028",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 309.33,
+                                "valueType": "Amount",
+                                "estimatedValue": 309.33,
+                                "start": "2026-04-22T09:54:26.7293157+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "71135120",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 164.12,
+                "publishedRate": 0,
+                "baseRate": 150.57,
+                "commission": 0,
+                "taxes": 13.55,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "13020809",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 164.12,
+                                "valueType": "Amount",
+                                "estimatedValue": 164.12,
+                                "start": "2026-04-22T09:54:26.7293213+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39763032",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 168.61,
+                "publishedRate": 0,
+                "baseRate": 140.63,
+                "commission": 0,
+                "taxes": 27.98,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "440759",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "Refundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": true,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 0,
+                                "valueType": "Amount",
+                                "estimatedValue": 0,
+                                "start": "2026-04-22T00:00:00+00:00",
+                                "end": "2026-08-20T15:59:59+00:00"
+                            },
+                            {
+                                "value": 168.61,
+                                "valueType": "Amount",
+                                "estimatedValue": 168.61,
+                                "start": "2026-08-20T16:00:59+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": true,
+                "refundable": true,
+                "payAtHotel": true,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39616280",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 353.24,
+                "publishedRate": 426.90,
+                "baseRate": 294.61,
+                "commission": 0,
+                "taxes": 58.63,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "25089",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "limited_time_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "limited_time_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "19"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 339.10,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 353.24,
+                                "valueType": "Amount",
+                                "estimatedValue": 353.24,
+                                "start": "2026-04-22T09:54:26.7293357+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39628831",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 277.70,
+                "publishedRate": 0,
+                "baseRate": 231.61,
+                "commission": 0,
+                "taxes": 46.09,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "25042",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 277.70,
+                                "valueType": "Amount",
+                                "estimatedValue": 277.70,
+                                "start": "2026-04-22T09:54:26.7293412+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "41604997",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 113.04,
+                "publishedRate": 0,
+                "baseRate": 103.70,
+                "commission": 0,
+                "taxes": 9.33,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "9406567",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 113.04,
+                                "valueType": "Amount",
+                                "estimatedValue": 113.04,
+                                "start": "2026-04-22T09:54:26.7293482+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39623053",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 250.94,
+                "publishedRate": 292.51,
+                "baseRate": 209.29,
+                "commission": 0,
+                "taxes": 41.65,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "8352231",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "limited_time_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "limited_time_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "15"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 230.14,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 250.94,
+                                "valueType": "Amount",
+                                "estimatedValue": 250.94,
+                                "start": "2026-04-22T09:54:26.7293556+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39638468",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 164.35,
+                "publishedRate": 0,
+                "baseRate": 137.07,
+                "commission": 0,
+                "taxes": 27.28,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "539188",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 164.35,
+                                "valueType": "Amount",
+                                "estimatedValue": 164.35,
+                                "start": "2026-04-22T09:54:26.7293612+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "38688811",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 345.90,
+                "publishedRate": 377.95,
+                "baseRate": 288.49,
+                "commission": 0,
+                "taxes": 57.41,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "9742492",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "limited_time_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "limited_time_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "9"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 291.98,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 345.90,
+                                "valueType": "Amount",
+                                "estimatedValue": 345.90,
+                                "start": "2026-04-22T09:54:26.7293677+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "60854437",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 169.56,
+                "publishedRate": 0,
+                "baseRate": 141.41,
+                "commission": 0,
+                "taxes": 28.14,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "11008330",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 169.56,
+                                "valueType": "Amount",
+                                "estimatedValue": 169.56,
+                                "start": "2026-04-22T09:54:26.7293732+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39636201",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 187.45,
+                "publishedRate": 0,
+                "baseRate": 156.34,
+                "commission": 0,
+                "taxes": 31.11,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "457724",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "Refundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 0,
+                                "valueType": "Amount",
+                                "estimatedValue": 0,
+                                "start": "2026-04-22T00:00:00+00:00",
+                                "end": "2026-08-20T15:59:59+00:00"
+                            },
+                            {
+                                "value": 187.45,
+                                "valueType": "Amount",
+                                "estimatedValue": 187.45,
+                                "start": "2026-08-20T16:00:59+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": true,
+                "refundable": true,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "32718368",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 268.46,
+                "publishedRate": 350.57,
+                "baseRate": 223.91,
+                "commission": 0,
+                "taxes": 44.56,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "45504",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offer": {
+                    "title": "Deal",
+                    "description": "seasonal_deal",
+                    "discountOffer": "0",
+                    "percentageDiscountOffer": "0"
+                },
+                "offers": [
+                    {
+                        "title": "Deal",
+                        "description": "seasonal_deal",
+                        "discountOffer": "0",
+                        "percentageDiscountOffer": "25"
+                    }
+                ],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "publishedRateProviderId": "hw-bookingcom-live",
+                "publishedRateProviderName": "BookingCom",
+                "payAtHotel": true,
+                "additionalCharges": [],
+                "publishedBaseRate": 283.84,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 268.46,
+                                "valueType": "Amount",
+                                "estimatedValue": 268.46,
+                                "start": "2026-04-22T09:54:26.729388+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": true,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39356724",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 347.59,
+                "publishedRate": 0,
+                "baseRate": 289.90,
+                "commission": 0,
+                "taxes": 57.69,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "2362674",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "Refundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": true,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 0,
+                                "valueType": "Amount",
+                                "estimatedValue": 0,
+                                "start": "2026-04-22T00:00:00+00:00",
+                                "end": "2026-07-22T15:59:59+00:00"
+                            },
+                            {
+                                "value": 347.59,
+                                "valueType": "Amount",
+                                "estimatedValue": 347.59,
+                                "start": "2026-07-22T16:00:59+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": true,
+                "refundable": true,
+                "payAtHotel": true,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        },
+        {
+            "id": "39632016",
+            "relevanceScore": "0",
+            "rate": {
+                "totalRate": 230.79,
+                "publishedRate": 0,
+                "baseRate": 192.48,
+                "commission": 0,
+                "taxes": 38.31,
+                "fees": 0,
+                "discounts": 0,
+                "providerId": "hw-bookingcom-live",
+                "providerHotelId": "25126",
+                "boardBasis": {
+                    "description": "RoomOnly",
+                    "type": "RoomOnly"
+                },
+                "refundability": "NonRefundable",
+                "providerName": "BookingCom",
+                "offers": [],
+                "distributionType": "Unknown",
+                "distributionChannel": "Any",
+                "type": "Published",
+                "payAtHotel": false,
+                "additionalCharges": [],
+                "publishedBaseRate": 0,
+                "cancellationPolicy": [
+                    {
+                        "rules": [
+                            {
+                                "value": 230.79,
+                                "valueType": "Amount",
+                                "estimatedValue": 230.79,
+                                "start": "2026-04-22T09:54:26.7294004+00:00",
+                                "end": "2026-08-22T00:00:00+00:00"
+                            }
+                        ]
+                    }
+                ],
+                "additionalInformation": [],
+                "isChildConvertedToAdult": false
+            },
+            "isNewInResult": true,
+            "moreRatesExpected": false,
+            "isRecommended": false,
+            "options": {
+                "freeBreakfast": false,
+                "freeCancellation": false,
+                "refundable": false,
+                "payAtHotel": false,
+                "contractedRateExists": false,
+                "roomOnly": true,
+                "halfBoard": false,
+                "fullBoard": false,
+                "isGstMandatory": false,
+                "isPANMandatory": false,
+                "allInclusive": false,
+                "isPrivateDistribution": false,
+                "isPublicDistribution": false,
+                "isOptimizedDistribution": false,
+                "isCorporateDistribution": false
+            },
+            "selectedSupplier": "BookingCom",
+            "availableSuppliers": []
+        }
+    ]
+}

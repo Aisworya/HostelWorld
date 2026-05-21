@@ -1,0 +1,1 @@
+By searchBox = By.xpath("//input[@id='searchInput']");
